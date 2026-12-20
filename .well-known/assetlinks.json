@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mushussain54.friendsconnect",
+    "sha256_cert_fingerprints": ["11:7A:FB:B3:64:59:3C:68:94:33:05:2A:FF:6E:32:25:65:C6:DE:7C:46:FF:F9:DF:58:CF:C3:A4:F0:30:4B:82"]
+  }
+}]
